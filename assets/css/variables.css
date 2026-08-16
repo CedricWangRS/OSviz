@@ -1,0 +1,58 @@
+/* OSviz - Design Tokens */
+:root {
+  --brand: #10b981;
+  --brand-hover: #059669;
+  --brand-light: rgba(16, 185, 129, 0.12);
+  --accent: #14b8a6;
+  --accent-light: rgba(20, 184, 166, 0.12);
+
+  --bg: #0a0e16;
+  --bg-card: #111827;
+  --bg-elevated: #1e293b;
+  --bg-input: #0f172a;
+  --bg-sidebar: #060a12;
+  --text: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  --border: #1e293b;
+  --border-light: #1e293b;
+  --success: #10b981;
+  --success-bg: rgba(16, 185, 129, 0.12);
+  --error: #ef4444;
+  --error-bg: rgba(239, 68, 68, 0.12);
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.12);
+  --info: #3b82f6;
+  --shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.4);
+  --glow: 0 0 12px rgba(16, 185, 129, 0.3);
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px;
+  --space-4: 16px; --space-5: 20px; --space-6: 24px;
+  --space-8: 32px; --space-10: 40px;
+  --radius-sm: 4px; --radius: 6px; --radius-lg: 12px;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', Consolas, monospace;
+  --transition: 150ms ease;
+  --sidebar-w: 320px;
+  --topbar-h: 56px;
+}
+
+[data-theme="light"] {
+  --bg: #eef2f8;
+  --bg-card: #ffffff;
+  --bg-elevated: #f0f4fa;
+  --bg-input: #ffffff;
+  --bg-sidebar: #e8edf5;
+  --text: #1a2744;
+  --text-secondary: #5a6a85;
+  --text-muted: #9ba8bd;
+  --border: #d4dceb;
+  --border-light: #e4e9f2;
+  --brand: #059669;
+  --brand-hover: #047857;
+  --brand-light: rgba(5, 150, 105, 0.08);
+  --shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
+  --shadow-lg: 0 4px 16px rgba(15,23,42,0.08);
+  --glow: 0 0 0 3px rgba(5,150,105,0.08), 0 2px 8px rgba(5,150,105,0.1);
+}

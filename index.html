@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSviz — AUTOSAR OS Schedule Visualizer</title>
+  <meta name="description" content="Simulate and visualize AUTOSAR OS task scheduling with interactive Gantt charts. Fixed-priority preemptive scheduling, response time analysis, zero dependencies.">
+  <meta name="theme-color" content="#10b981">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body data-theme="dark">
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <header class="topbar" id="topbar"></header>
+    <main class="main" id="main"></main>
+  </div>
+
+  <script src="./assets/js/scheduler.js"></script>
+  <script src="./assets/js/gantt.js"></script>
+  <script src="./assets/js/rt-analysis.js"></script>
+  <script src="./assets/js/store.js"></script>
+  <script src="./assets/js/presets.js"></script>
+  <script src="./assets/js/app.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
